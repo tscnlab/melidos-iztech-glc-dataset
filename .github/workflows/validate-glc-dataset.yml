@@ -14,6 +14,6 @@ permissions:
 
 jobs:
   validate:
-    uses: GlobalLightCommons/glc-framework/.github/workflows/validate.yml@dfd412d54091a70abc597925a5e48c6b71404a08 # framework-v0.1.0
+    uses: GlobalLightCommons/glc-framework/.github/workflows/validate.yml@9aae71ddb24a7435b5d058170cde84054a1b4013 # validator-v0.6.0
     with:
       datapackage: datapackage.json
